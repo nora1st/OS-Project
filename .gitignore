@@ -1,0 +1,5 @@
+OS_Project
+main
+project_test
+test_*
+*.o
